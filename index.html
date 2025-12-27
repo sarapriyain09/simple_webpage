@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Splendid Technology</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Splendid Technology</div>
+    <nav aria-label="Primary">
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero-text">
+      <h1>Get More Customers with a Professional Website &amp; Web App</h1>
+      <p>We help small businesses and startups in the UK grow with mobile-friendly websites, booking systems, dashboards, and MVP platforms.</p>
+      <a href="#contact" class="btn">Get Your Free Website Review</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero-mockup.svg" alt="Example website mockup" />
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>Small Business Websites</h3>
+        <ul>
+          <li>Mobile-Friendly &amp; Fast</li>
+          <li>Booking Systems &amp; Maps</li>
+          <li>Optimised for Enquiries</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <h3>Startup MVPs &amp; Web Apps</h3>
+        <ul>
+          <li>Launch Your Idea Quickly</li>
+          <li>Dashboards &amp; Auth Systems</li>
+          <li>MVP Development</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <h3>Advanced Platforms &amp; Portals</h3>
+        <ul>
+          <li>Membership &amp; Mentor Portals</li>
+          <li>Custom Dashboards</li>
+          <li>Secure &amp; Scalable</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2>Our Recent Projects</h2>
+    <div class="portfolio">
+      <div class="portfolio-card">
+        <img src="images/homekitchen.png" alt="Home-Kitchen UK screenshot" />
+        <h4>Home-Kitchen UK</h4>
+        <p>E-Commerce Website for kitchen supplies</p>
+        <a href="https://home-kitchen.uk/" class="btn" target="_blank" rel="noopener noreferrer">View Project</a>
+      </div>
+      <div class="portfolio-card">
+        <img src="images/mendforworks.png" alt="MendForWorks screenshot" />
+        <h4>MendForWorks</h4>
+        <p>Booking &amp; Dashboard Platform</p>
+        <a href="https://www.mendforworks.com/" class="btn" target="_blank" rel="noopener noreferrer">View Project</a>
+      </div>
+      <div class="portfolio-card">
+        <img src="images/kodisupermarket.png" alt="Kodi Supermarket screenshot" />
+        <h4>Kodi Supermarket</h4>
+        <p>Online Supermarket Site</p>
+        <a href="https://kodisupermarket.co.uk/" class="btn" target="_blank" rel="noopener noreferrer">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section aria-label="Why choose us">
+    <h2>Why Choose Splendid Technology</h2>
+    <div class="why-choose">
+      <div class="why-card">
+        <h4>UK-Based &amp; Reliable</h4>
+      </div>
+      <div class="why-card">
+        <h4>Proven Expertise</h4>
+      </div>
+      <div class="why-card">
+        <h4>Clear Pricing &amp; Scope</h4>
+      </div>
+      <div class="why-card">
+        <h4>Focused on Results</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section aria-label="How it works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step-card">
+        <h4>1. Free Website Review</h4>
+        <p>We assess your site or idea</p>
+      </div>
+      <div class="step-card">
+        <h4>2. Build &amp; Launch</h4>
+        <p>Develop &amp; launch your project</p>
+      </div>
+      <div class="step-card">
+        <h4>3. Grow &amp; Support</h4>
+        <p>Ongoing help &amp; optimisation</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:30px;">
+      <a href="#contact" class="btn">Start Your Free Review Today</a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" aria-label="Call to action">
+    <h2>Ready to Grow Your Business Online?</h2>
+    <p>Get a professional website or MVP web app that brings real enquiries and customers.</p>
+    <a href="#contact" class="btn">Request Free Website Review</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-label="Contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <div class="contact-card">
+        <h3>Request a Free Website Review</h3>
+        <form action="mailto:info@splendidtechnology.co.uk" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us what you want to build (website, booking system, dashboard, MVP)..." required></textarea>
+          </div>
+          <button class="btn" type="submit">Send</button>
+          <p class="help">This form opens your email client. If you prefer, email us directly.</p>
+        </form>
+      </div>
+
+      <div class="contact-card">
+        <h3>Direct Contact</h3>
+        <p><strong>Email:</strong> <a href="mailto:info@splendidtechnology.co.uk">info@splendidtechnology.co.uk</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+447721952967">+44-7721952967</a></p>
+        <p style="margin-top: 12px;">Serving small businesses and startups across the UK.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Splendid Technology | <a href="#">Home</a> | <a href="#services">Services</a> | <a href="#portfolio">Portfolio</a> | <a href="#contact">Contact</a></p>
+    <p>Email: info@splendidtechnology.co.uk | Phone: <a href="tel:+447721952967">+44-7721952967</a></p>
+    <p>
+      <a href="#">LinkedIn</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a>
+    </p>
+  </footer>
+
+</body>
+</html>
